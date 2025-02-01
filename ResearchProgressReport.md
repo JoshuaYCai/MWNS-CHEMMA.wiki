@@ -61,3 +61,10 @@ Findings:
 
         "PROBE MWNS DATA"
 
+Reference:
+
+1. Biological Manipulation of Lake Erie and its Ecosystem
+
+![image](https://github.com/user-attachments/assets/8399a2d5-72cd-45fe-be13-49d57ec394bd)
+
+https://storymaps.arcgis.com/stories/94b4c7b8f46e4ad3ab22b7d7da557a02
