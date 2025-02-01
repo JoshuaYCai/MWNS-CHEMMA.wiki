@@ -68,3 +68,14 @@ Reference:
 ![image](https://github.com/user-attachments/assets/8399a2d5-72cd-45fe-be13-49d57ec394bd)
 
 https://storymaps.arcgis.com/stories/94b4c7b8f46e4ad3ab22b7d7da557a02
+
+
+
+![Lake Erie eutrophication](https://eoimages.gsfc.nasa.gov/images/imagerecords/77000/77506/erie_tmo_2012081_lrg.jpg)
+March 21, 2012
+https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
+
+Findings:
+
+1. PPUT has the highest amount of samples across the board (all 11 sites).
+2. Other parameters have similar amount of samples.
