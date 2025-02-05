@@ -79,7 +79,7 @@ March 21, 2012
 https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 
-Results:
+### Results:
 1. Created R script "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
 
 ![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
@@ -94,7 +94,7 @@ Results:
 ![sample_counts_smith_creek](https://github.com/user-attachments/assets/312de977-70b3-4861-b03f-9117065cda3a)
 ![sample_counts_venison_creek](https://github.com/user-attachments/assets/f51d07c0-a0b8-4725-bed9-e2575e902c47)
 
-
+2
 
 Findings:
 
