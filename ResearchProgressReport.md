@@ -58,7 +58,7 @@
 
 
 
-.
+
 ***
 ***
 
@@ -105,7 +105,8 @@ Deliverable:
 ![sample_counts_smith_creek](https://github.com/user-attachments/assets/312de977-70b3-4861-b03f-9117065cda3a)
 ![sample_counts_venison_creek](https://github.com/user-attachments/assets/f51d07c0-a0b8-4725-bed9-e2575e902c47)
 
-2. Created "01-29-Task1.1.R" to find out how many samples per site per parameter _per season_. Deliverable: 
+2. Created "01-29-Task1.1.R" to find out how many samples per site per parameter _per season_. <br>
+Deliverable: 
 
 ![seasonal_sample_counts_AGUT](https://github.com/user-attachments/assets/86b8f9f5-070b-4947-9da9-4924f0846195)
 ![seasonal_sample_counts_AGUT](https://github.com/user-attachments/assets/a76adc78-fff9-442c-82c8-f39de1b10748)
@@ -172,7 +173,7 @@ Deliverable:
 ![seasonal_sample_counts_ZRUT](https://github.com/user-attachments/assets/b6033d00-407f-494a-b334-701c970f5431)
 
 3. Created "01-29-Task1.3.R" to summarize all 11 sites chem.csv.  <br>
-Deliverable: 
+Deliverable: <br>
 [site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx) <br>
 [site_summary_priority_parameters.csv](https://github.com/user-attachments/files/18669517/site_summary_priority_parameters.csv)
 
@@ -217,6 +218,11 @@ https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 8.2 N colourimetry  
 8.3 S automated ion chromatography (IC), electrodes for H2S  
 
+        Week 6
+        Commit: 2nd Feb 2025
+        Update before meeting with advisor
+
+        "MWNS DESCRIPTION"
 
 ### Next:
 
