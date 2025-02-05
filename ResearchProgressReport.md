@@ -9,7 +9,7 @@
 
         "MWNS KNOW YOUR DATA"
 
-Results:
+### Results:
 
 1. Explored the structure of MWNS dataset
     Platform: RStudio IDE
@@ -20,13 +20,13 @@ Results:
 3. Located Monitoring Station through coordinates. See MWNS-CHEMMA/dataExploration/image/GIS/MWNS_mntStation.PNG
     Platform: QGIS
 
-Findings:
+### Findings:
 
 1. Inital RStudio IDE setup took some time.
 2. It seems there was probably a major, serious pollution event for Big Creek in the late 2019, where several parameters show abrupt concentration increases （i.e. silver, cadnium, nickle, etc)
 3. Not all parameters are monitored throughout the duration of the program. Some watershed has very few datapoints (e.g. temperature for Larches Creek)
 
-Next:
+### Next:
 
 1. Finish data exploration (MWNSdataExploration.R)
 2. Find out the if seasonal trends exist, if so how
@@ -41,11 +41,11 @@ Next:
 
         "SEASONAL TREND"
 
-Results:
+### Results:
 
 1. Produced on jpeg image that shows variation of all parameters of all rivers throughtout the seasonal cycle. See seasonal_trends.png
 
-Findings:
+### Findings:
 
 1. KKUT (potassium), NNOTUR (nitrate total), ZIUT (zinc), VVUT (vanadium), TIUT (titanium), CAUT (calcium), CLIDUR (chloride) have higher varaition in summer.
 2. River waters were harder as HARDT (hardness) for some rivers
@@ -63,7 +63,7 @@ Findings:
 
         "PROBE MWNS DATA"
 
-Reference:
+### Reference:
 
 1. Biological Manipulation of Lake Erie and its Ecosystem
 
@@ -80,7 +80,8 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 
 ### Results:
-1. Created R script "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
+
+1. Created "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
 
 ![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
 ![sample_counts_gage_creek](https://github.com/user-attachments/assets/9c5d320a-849d-4e87-bd07-4996d701e570)
@@ -94,9 +95,12 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 ![sample_counts_smith_creek](https://github.com/user-attachments/assets/312de977-70b3-4861-b03f-9117065cda3a)
 ![sample_counts_venison_creek](https://github.com/user-attachments/assets/f51d07c0-a0b8-4725-bed9-e2575e902c47)
 
-2
+2. Created "01-29-Task1.1.R" to find out how many samples per site per parameter _per season_. Deliverable: 
 
-Findings:
+![seasonal_sample_counts_AGUT](https://github.com/user-attachments/assets/86b8f9f5-070b-4947-9da9-4924f0846195)
+
+
+### Findings:
 
 1. PPUT has the highest amount of samples across the board (all 11 sites).
 2. Other parameters have similar amount of samples.
