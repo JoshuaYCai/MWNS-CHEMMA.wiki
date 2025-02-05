@@ -89,7 +89,9 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 ### Results:
 
-1. Created "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
+1. Created "01-29-Task1.1.R" to find out how many samples per site per parameter.
+Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/dataExploration/Rscript/01-29-Task1.1.R
+Deliverable: 
 
 ![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
 ![sample_counts_gage_creek](https://github.com/user-attachments/assets/9c5d320a-849d-4e87-bd07-4996d701e570)
