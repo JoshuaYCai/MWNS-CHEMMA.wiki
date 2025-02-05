@@ -212,15 +212,7 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 8.1 P colourimetry
 8.2 N colourimetry
 8.3 S automated ion chromatography (IC), electrodes for H2S
-.
-.
-.
-.
-.
-.
-.
-.
 
-
-
-
+Next:
+1. Summary stat for each site per parameter
+2. Write essay skeleton
