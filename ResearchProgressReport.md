@@ -173,7 +173,8 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 [site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx)
 [site_summary_priority_parameters.csv](https://github.com/user-attachments/files/18669517/site_summary_priority_parameters.csv)
 
-
+4. Wrote the initial version of MWNS description for the final paper
+https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 
 ### Findings:
 
