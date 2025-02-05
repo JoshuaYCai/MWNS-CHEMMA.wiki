@@ -1,6 +1,6 @@
 # 
 
-## Multi-Watershed Nutrient Study
+### Multi-Watershed Nutrient Study
 
 The Multi-Watershed Nutrient Study (MWNS) was launched by the Ontario Ministry of Environment, Conservation and Parks (MOECC) in 2014 as a large-scale monitoring initiative aimed at understanding nutrient mobilization and transport in agricultural headwater watersheds of the Canadian Lower Great Lakes Basin (CLGLB). Covering approximately 110,000 km², this region has historically impacted by nutrient pollution, particularly phosphorus, leading to widespread eutrophication in the Great Lakes (Schindler, 1977). While regulatory efforts such as the 1972 Canada-US Great Lakes Water Quality Agreement successfully mitigated point-source pollution, non-point sources, primarily agicultural sources, remained a persistent challenge (Johns, 2017).
 
@@ -10,4 +10,7 @@ A core goal of MWNS was to improve understanding of nutrient dynamics under diff
 
 By leveraging modern hydrological and statistical techniques, MWNS advanced nutrient modeling efforts. Researchers used stable water isotopes (¹⁸O and ²H) to trace hydrological pathways, improving the hydrochemical characterization of event-driven phosphorus loss mechanisms (Gospodyn et al., 2022). Furthermore, machine-learning-enhanced statistical models integrated high-frequency flow hysteresis data to improve predictions of nutrient loads (Biagi et al., 2022). This extensive dataset has since provided an invaluable foundation for assessing the effectiveness of watershed management policies and developing future nutrient mitigation strategies in the CLGLB.
 
-## Applying CHEMMA to MWNS dataset
+### Convex Hull End-Member Mixing Analysis
+CHEMMA
+
+### Applying CHEMMA to MWNS dataset
