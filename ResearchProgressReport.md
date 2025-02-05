@@ -1,6 +1,7 @@
+***
+***
 
-
------------------------------------------------- RESEARCH PROGRESS REPORT 1 ------------------------------------------------
+# RESEARCH PROGRESS REPORT 1 
 
 
         Week: 3
@@ -52,10 +53,19 @@
 3. Generally, rivers are varying in turbidity during winter-spring phase, i.e. some rivers might be more turbid during winter-spring phase (higher variation in TRUB)
 
 
+
+
+
+
+
+
+
+
+***
 ***
 
------------------------------------------------- RESEARCH PROGRESS REPORT 2 ------------------------------------------------
 
+# RESEARCH PROGRESS REPORT 2
 
         Week: 5
         Commit: 1st Feb 2025
@@ -161,6 +171,9 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 ![seasonal_sample_counts_ZNUT](https://github.com/user-attachments/assets/362dd4fa-3efc-4db9-ba20-8680f403d54b)
 ![seasonal_sample_counts_ZRUT](https://github.com/user-attachments/assets/b6033d00-407f-494a-b334-701c970f5431)
 
+3. Created "01-29-Task1.3.R" to summarize all 11 sites chem.csv. Deliverable: 
+[site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx)
+
 
 ### Findings:
 
@@ -168,11 +181,11 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 2. Other parameters have similar amount of samples.
 
 3. It seems MOECP is very concerned about P concentration for below reasons:
-3.1 Eutrophicaion: P is the key nutrient
-3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
-3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
-3.4 Regulatory focus: guideline limits
-3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities
+* 3.1 Eutrophicaion: P is the key nutrient
+* 3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
+* 3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
+* 3.4 Regulatory focus: guideline limits
+* 3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities
 
 4. Nitrogen (N) imporant but not as concerning as P
 4.1 N is also essential nutrient (protein, chlorophyll, DNA)
@@ -182,7 +195,7 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 5. Sulphur (S) important but not as concerning as P
 5.1 S is essential for synthesis of amino acid and protein
-5.2 Forms: sulphate (SO4 2-)， hydrogen sulphide (H2S) from anaerobic condition (sediment, stagnant water)
+5.2 Forms: sulphate (SO4 2-), hydrogen sulphide (H2S) from anaerobic condition (sediment, stagnant water)
 5.3 Impacts: acidification, H2S toxicity to aquatic organisms and humans, S can corrode infrastructure and equipment
 5.4 Sources: industrial emission, mining, atm deposition (SO2 -> SO4 2-), natural (volcanic, decomp of organic matter)
 
