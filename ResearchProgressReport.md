@@ -83,6 +83,18 @@ Results:
 1. Created R script "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
 
 ![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
+![sample_counts_gage_creek](https://github.com/user-attachments/assets/9c5d320a-849d-4e87-bd07-4996d701e570)
+![sample_counts_garvey_creek](https://github.com/user-attachments/assets/8fb1384b-79a4-4280-abb6-d4ef8ca46d3d)
+![sample_counts_larches_creek](https://github.com/user-attachments/assets/88b34318-525e-4b78-b473-cdcb4aeb1fa0)
+![sample_counts_little_ausable](https://github.com/user-attachments/assets/4d2e8f92-f530-42b1-bbb6-4bcfddc34257)
+![sample_counts_nanticoke_creek](https://github.com/user-attachments/assets/d8310811-1c09-4600-8d07-d4e4d5192cb8)
+![sample_counts_nissouri_creek](https://github.com/user-attachments/assets/25e0ff5e-0fe2-4c89-9210-08a1f956940e)
+![sample_counts_north_creek](https://github.com/user-attachments/assets/06779d1a-fcd3-486c-8115-1df8c7fd5dab)
+![sample_counts_north_maitland](https://github.com/user-attachments/assets/59f65c87-4532-4e8c-9097-b6ad8035cd3f)
+![sample_counts_smith_creek](https://github.com/user-attachments/assets/312de977-70b3-4861-b03f-9117065cda3a)
+![sample_counts_venison_creek](https://github.com/user-attachments/assets/f51d07c0-a0b8-4725-bed9-e2575e902c47)
+
+
 
 Findings:
 
