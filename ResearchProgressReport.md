@@ -51,16 +51,14 @@
 1. KKUT (potassium), NNOTUR (nitrate total), ZIUT (zinc), VVUT (vanadium), TIUT (titanium), CAUT (calcium), CLIDUR (chloride) have higher varaition in summer.
 2. River waters were harder as HARDT (hardness) for some rivers
 3. Generally, rivers are varying in turbidity during winter-spring phase, i.e. some rivers might be more turbid during winter-spring phase (higher variation in TRUB)
- 
- 
- 
- 
- 
- 
- 
- 
- 
 
+
+
+
+
+
+
+.
 ***
 ***
 
@@ -214,3 +212,15 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 8.1 P colourimetry
 8.2 N colourimetry
 8.3 S automated ion chromatography (IC), electrodes for H2S
+.
+.
+.
+.
+.
+.
+.
+.
+
+
+
+
