@@ -184,39 +184,41 @@ https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 1. PPUT has the highest amount of samples across the board (all 11 sites).
 2. Other parameters have similar amount of samples.
 
-3. It seems MOECP is very concerned about P concentration for below reasons
-3.1 Eutrophicaion: P is the key nutrient
-3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
+3. It seems MOECP is very concerned about P concentration for below reasons  
+3.1 Eutrophicaion: P is the key nutrient  
+3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)  
 3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
-3.4 Regulatory focus: guideline limits
-3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities
+3.4 Regulatory focus: guideline limits  
+3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities  
 
-4. Nitrogen (N) imporant but not as concerning as P
-4.1 N is also essential nutrient (protein, chlorophyll, DNA)
-4.2 Forms: nitrate (NO3 -), ammonium (NH4 +), nitrite (NO2 -), total N (TN)
-4.3 Impacts: eutrophication, drinking water contamination (methemoglobinemia), acidification
-4.4 Sources: agricultural runoff, wastewater treatment plants, atm deposition (NOx from fossil fuel exhaust pipe), natural sources (decomposition)
+4. Nitrogen (N) imporant but not as concerning as P  
+4.1 N is also essential nutrient (protein, chlorophyll, DNA)  
+4.2 Forms: nitrate (NO3 -), ammonium (NH4 +), nitrite (NO2 -), total N (TN)  
+4.3 Impacts: eutrophication, drinking water contamination (methemoglobinemia), acidification  
+4.4 Sources: agricultural runoff, wastewater treatment plants, atm deposition (NOx from fossil fuel exhaust pipe), natural sources (decomposition)  
 
-5. Sulphur (S) important but not as concerning as P
-5.1 S is essential for synthesis of amino acid and protein
-5.2 Forms: sulphate (SO4 2-), hydrogen sulphide (H2S) from anaerobic condition (sediment, stagnant water)
-5.3 Impacts: acidification, H2S toxicity to aquatic organisms and humans, S can corrode infrastructure and equipment
-5.4 Sources: industrial emission, mining, atm deposition (SO2 -> SO4 2-), natural (volcanic, decomp of organic matter)
+5. Sulphur (S) important but not as concerning as P  
+5.1 S is essential for synthesis of amino acid and protein  
+5.2 Forms: sulphate (SO4 2-), hydrogen sulphide (H2S) from anaerobic condition (sediment, stagnant water)  
+5.3 Impacts: acidification, H2S toxicity to aquatic organisms and humans, S can corrode infrastructure and equipment  
+5.4 Sources: industrial emission, mining, atm deposition (SO2 -> SO4 2-), natural (volcanic, decomp of organic matter)  
 
 6. P primarily linked to eutrophication in FRESHWATER systems, N for coastal and marine system, S primarily associated with acidification and toxicity RATHER THAN eutrophication
 
-7. P is easier to monitor
-7.1 P has fewer chm forms: orthophosphate (Po4 3-), organic phosphorus (often measured as part of total P); N in many forms (nitrate, nitrite, ammonium, organic nitrogen) each requiring different analytical methods; S can exist as sulphate (SO4 2-), hydrogen sulphide (H2S), and organic S, each with diff behaviour and measurement techniques
-7.2 Hehaviour: P tends to bind with soil, relatively stable; N very dynamic and can rapidly transform; S can undergo redox (SO4 2- <-> H2S)
-7.3 Analytical methods: P colourimetric methods for orthophosphate, total P -> orthophosphate -> colourimetric assay; N requires seperate methods for each form; S similar to N
-7.4 P concentrations are usually higher than N, S
-7.5 P comes from mostly point source or area source (soil erosion), but N S could come from atm deposition
+7. P is easier to monitor  
+7.1 P has fewer chm forms: orthophosphate (Po4 3-), organic phosphorus (often measured as part of total P); N in many forms (nitrate, nitrite, ammonium, organic nitrogen) each requiring different analytical methods; S can exist as sulphate (SO4 2-), hydrogen sulphide (H2S), and organic S, each with diff behaviour and measurement techniques  
+7.2 Hehaviour: P tends to bind with soil, relatively stable; N very dynamic and can rapidly transform; S can undergo redox (SO4 2- <-> H2S)  
+7.3 Analytical methods: P colourimetric methods for orthophosphate, total P -> orthophosphate -> colourimetric assay; N requires seperate methods for each form; S similar to N  
+7.4 P concentrations are usually higher than N, S  
+7.5 P comes from mostly point source or area source (soil erosion), but N S could come from atm deposition  
 
-8. HOW TO MEASURE??
-8.1 P colourimetry
-8.2 N colourimetry
-8.3 S automated ion chromatography (IC), electrodes for H2S
+8. HOW TO MEASURE??  
+8.1 P colourimetry  
+8.2 N colourimetry  
+8.3 S automated ion chromatography (IC), electrodes for H2S  
 
-Next:
-1. Summary stat for each site per parameter
-2. Write essay skeleton
+
+### Next:
+
+1. Summary stat for each site per parameter  
+2. Write essay skeleton  
