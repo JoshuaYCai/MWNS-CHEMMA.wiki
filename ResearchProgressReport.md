@@ -89,8 +89,8 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 ### Results:
 
-1. Created "01-29-Task1.1.R" to find out how many samples per site per parameter.
-Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/dataExploration/Rscript/01-29-Task1.1.R
+1. Created "01-29-Task1.1.R" to find out how many samples per site per parameter. <br>
+Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/dataExploration/Rscript/01-29-Task1.1.R <br>
 Deliverable: 
 
 ![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
@@ -171,11 +171,12 @@ Deliverable:
 ![seasonal_sample_counts_ZNUT](https://github.com/user-attachments/assets/362dd4fa-3efc-4db9-ba20-8680f403d54b)
 ![seasonal_sample_counts_ZRUT](https://github.com/user-attachments/assets/b6033d00-407f-494a-b334-701c970f5431)
 
-3. Created "01-29-Task1.3.R" to summarize all 11 sites chem.csv. Deliverable: 
-[site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx)
+3. Created "01-29-Task1.3.R" to summarize all 11 sites chem.csv.  <br>
+Deliverable: 
+[site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx) <br>
 [site_summary_priority_parameters.csv](https://github.com/user-attachments/files/18669517/site_summary_priority_parameters.csv)
 
-4. Wrote the initial version of MWNS description for the final paper
+4. Wrote the initial version of MWNS description for the final paper <br>
 https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 
 ### Findings:
@@ -183,7 +184,7 @@ https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 1. PPUT has the highest amount of samples across the board (all 11 sites).
 2. Other parameters have similar amount of samples.
 
-3. It seems MOECP is very concerned about P concentration for below reasons:
+3. It seems MOECP is very concerned about P concentration for below reasons
 3.1 Eutrophicaion: P is the key nutrient
 3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
 3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
