@@ -52,6 +52,8 @@ Findings:
 3. Generally, rivers are varying in turbidity during winter-spring phase, i.e. some rivers might be more turbid during winter-spring phase (higher variation in TRUB)
 
 
+***
+
 ------------------------------------------------ RESEARCH PROGRESS REPORT 2 ------------------------------------------------
 
 
@@ -70,10 +72,17 @@ Reference:
 https://storymaps.arcgis.com/stories/94b4c7b8f46e4ad3ab22b7d7da557a02
 
 
+2. NASA satellite imagery of Lake Erie's algal bloom issue
 
 ![Lake Erie eutrophication](https://eoimages.gsfc.nasa.gov/images/imagerecords/77000/77506/erie_tmo_2012081_lrg.jpg)
 March 21, 2012
 https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
+
+
+Results:
+1. Created R script "01-29-Task1.1.R" to find out how many samples per site per parameter. Deliverable: 
+
+![sample_counts_big_creek](https://github.com/user-attachments/assets/a20be2b9-6c70-43c9-a471-7f0faa90cd2f)
 
 Findings:
 
