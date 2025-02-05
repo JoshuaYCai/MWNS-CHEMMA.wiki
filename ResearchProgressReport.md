@@ -51,15 +51,15 @@
 1. KKUT (potassium), NNOTUR (nitrate total), ZIUT (zinc), VVUT (vanadium), TIUT (titanium), CAUT (calcium), CLIDUR (chloride) have higher varaition in summer.
 2. River waters were harder as HARDT (hardness) for some rivers
 3. Generally, rivers are varying in turbidity during winter-spring phase, i.e. some rivers might be more turbid during winter-spring phase (higher variation in TRUB)
-
-
-
-
-
-
-
-
-
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
 ***
 ***
@@ -173,6 +173,8 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 3. Created "01-29-Task1.3.R" to summarize all 11 sites chem.csv. Deliverable: 
 [site_parameter_summary.xlsx](https://github.com/user-attachments/files/18669506/site_parameter_summary.xlsx)
+[site_summary_priority_parameters.csv](https://github.com/user-attachments/files/18669517/site_summary_priority_parameters.csv)
+
 
 
 ### Findings:
@@ -181,11 +183,11 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 2. Other parameters have similar amount of samples.
 
 3. It seems MOECP is very concerned about P concentration for below reasons:
-* 3.1 Eutrophicaion: P is the key nutrient
-* 3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
-* 3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
-* 3.4 Regulatory focus: guideline limits
-* 3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities
+3.1 Eutrophicaion: P is the key nutrient
+3.2 P source: agricultural runoff, urban runoff, industrial discharge (not much), natural sources (less likely for Lake Erie)
+3.3 Environmental and health impacts: water quality degradation (water treatment cost), biodiversity loss, economic loss (tourism, fishery)
+3.4 Regulatory focus: guideline limits
+3.5 P is also highly variable due to seasonal cycle, weather events and anthropogenic activities
 
 4. Nitrogen (N) imporant but not as concerning as P
 4.1 N is also essential nutrient (protein, chlorophyll, DNA)
@@ -201,7 +203,7 @@ https://www.earthobservatory.nasa.gov/images/77506/lake-erie-stirred-up
 
 6. P primarily linked to eutrophication in FRESHWATER systems, N for coastal and marine system, S primarily associated with acidification and toxicity RATHER THAN eutrophication
 
-7. P is easier to monitor:
+7. P is easier to monitor
 7.1 P has fewer chm forms: orthophosphate (Po4 3-), organic phosphorus (often measured as part of total P); N in many forms (nitrate, nitrite, ammonium, organic nitrogen) each requiring different analytical methods; S can exist as sulphate (SO4 2-), hydrogen sulphide (H2S), and organic S, each with diff behaviour and measurement techniques
 7.2 Hehaviour: P tends to bind with soil, relatively stable; N very dynamic and can rapidly transform; S can undergo redox (SO4 2- <-> H2S)
 7.3 Analytical methods: P colourimetric methods for orthophosphate, total P -> orthophosphate -> colourimetric assay; N requires seperate methods for each form; S similar to N
