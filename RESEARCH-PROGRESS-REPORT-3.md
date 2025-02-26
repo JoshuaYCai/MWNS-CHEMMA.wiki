@@ -13,7 +13,7 @@
 ### Results:
 
 
-1. Using R, iteratively created png images for Priority List parameter for each river.
+1. Using R, iteratively created png images for Priority List parameter for each river.  
 Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.3.R
 
 ![boxplot_ALKT](https://github.com/user-attachments/assets/81615849-7a4b-43e7-8eee-089a341b8f52)
@@ -29,7 +29,7 @@ Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.3.R
 ![boxplot_SIO3UR](https://github.com/user-attachments/assets/f3071897-2f3b-4451-aad5-b09efd9f77c2)
 ![boxplot_SSO4UR](https://github.com/user-attachments/assets/1204dc6a-6965-4b67-ac9e-5455d27fd9f3)
 
-2. Isolated mild outliers and extreme outliers
+2. Isolated mild outliers and extreme outliers  
 Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.2.R
 
 site - max_value  
