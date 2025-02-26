@@ -29,6 +29,8 @@ Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.3.R
 ![boxplot_SIO3UR](https://github.com/user-attachments/assets/f3071897-2f3b-4451-aad5-b09efd9f77c2)
 ![boxplot_SSO4UR](https://github.com/user-attachments/assets/1204dc6a-6965-4b67-ac9e-5455d27fd9f3)
 
+I have yet decided to get the granularity down to 1 site, 1 season, 1 parameter, after consulting with my Advisor, because it seems there is usually only one outlier per site per parameter.
+
 2. Confirmed that red crosses represent outliers, which is datapoint outside of 1.5-IQR. And isolated mild outliers and extreme outliers  
 Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.2.R
 
