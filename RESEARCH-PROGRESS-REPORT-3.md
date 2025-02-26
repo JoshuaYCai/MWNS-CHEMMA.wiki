@@ -47,6 +47,7 @@ site - max_value
 > 11 venison creek - 242  
 
 3. Drafted description on how MWNS data can be easily used in CHEMMA
+URL: https://1drv.ms/w/c/e8ed5be3304f47dc/EWDbQoMTAZlCrNQnIUJzWb8BbEp6O-LSfZFfnsvgmLyNvg?e=YDuq6F
 
 ### Findings:
 
