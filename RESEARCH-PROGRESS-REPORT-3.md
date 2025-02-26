@@ -1,7 +1,3 @@
-***
-***
-
-# RESEARCH PROGRESS REPORT 3 
 
 
         Week: 9
