@@ -1,7 +1,3 @@
-***
-***
-
-# RESEARCH PROGRESS REPORT 1 
 
 
         Week: 3
