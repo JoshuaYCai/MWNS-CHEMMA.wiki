@@ -47,9 +47,13 @@ site - max_value
 > 11 venison creek - 242  
   
   
+3. Summarized A-List parameters in table format
+
+![image](https://github.com/user-attachments/assets/dc3fb1b8-d182-4606-a4fb-84f954e25671)
 
 
-3. Drafted description on how MWNS data can be easily used in CHEMMA
+
+4. Drafted description on how MWNS data can be easily used in CHEMMA  
 URL: https://1drv.ms/w/c/e8ed5be3304f47dc/EWDbQoMTAZlCrNQnIUJzWb8BbEp6O-LSfZFfnsvgmLyNvg?e=YDuq6F
 
 ### Findings:
