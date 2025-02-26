@@ -180,6 +180,9 @@ Deliverable: <br>
 4. Wrote the initial version of MWNS description for the final paper <br>
 https://github.com/JoshuaYCai/MWNS-CHEMMA/wiki/EES1101Y-Research-Paper
 
+5. Found sample counts per site per parameter  
+https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/sampCountPerSitePerParm.R
+
 ### Findings:
 
 1. PPUT has the highest amount of samples across the board (all 11 sites).
