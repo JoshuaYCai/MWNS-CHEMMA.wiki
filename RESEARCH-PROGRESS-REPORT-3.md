@@ -32,27 +32,27 @@ Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.3.R
 2. Isolated mild outliers and extreme outliers
 Script: https://github.com/JoshuaYCai/MWNS-CHEMMA/blob/main/02-05-Task1.2.R
 
-   site            max_value
-   <chr>               <dbl>
- 1 big creek          478   
- 2 gage creek           8.78
- 3 garvey creek        96   
- 4 larches creek       56.2 
- 5 little ausable      34.2 
- 6 nanticoke creek    265   
- 7 nissouri creek     278   
- 8 north creek         82.7 
- 9 north maitland      49.8 
-10 smith creek        275   
-11 venison creek      242  
+site - max_value  
+
+> 1 big creek - 478  
+> 2 gage creek - 8.78  
+> 3 garvey creek - 96  
+> 4 larches creek - 56.2  
+> 5 little ausable - 34.2  
+> 6 nanticoke creek - 265  
+> 7 nissouri creek - 278  
+> 8 north creek - 82.7  
+> 9 north maitland - 49.8  
+> 10 smith creek - 275  
+> 11 venison creek - 242  
 
 3. Drafted description on how MWNS data can be easily used in CHEMMA
 
 ### Findings:
 
-1. Understanding 1.5 IQR took some time, especially Upper Whisker Limit vs Max Observed Value.
-2. It seems there are extreme outliers for several parameters, which may need further investigation
-3. temp.csv, turb.csv might be of use? Not at all?
+1. Understanding 1.5 IQR took some time, especially difference between Upper Whisker Limit and Max Observed Value. Undergrad stat not enough..
+2. It seems extreme outliers exist for several parameters --> further investigation
+3. temp.csv, turb.csv might be of use later?
 
 ### Next:
 
